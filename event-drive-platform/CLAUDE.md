@@ -37,3 +37,4 @@
 2. For changes requiring review: use `tools/propose.py` and `tools/review.py`.
 3. Add append-only events for session-level history.
 4. Run `tools/lint.py` then `tools/rebuild-views.sh` and `tools/rebuild-indexes.sh` before committing.
+
